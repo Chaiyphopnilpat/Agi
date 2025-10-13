@@ -1,8 +1,8 @@
 
 'use client';
 
-import Navigation from '@/components/Navigation';
-import BottomTabBar from '@/components/BottomTabBar';
+// import Navigation from '@/components/Navigation';
+// import BottomTabBar from '@/components/BottomTabBar';
 import Link from 'next/link';
 
 export default function Home() {
@@ -53,7 +53,7 @@ export default function Home() {
 
   return (
     <>
-      <Navigation />
+      {/* <Navigation /> */}
       <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-purple-50 pt-20 pb-24">
         <div className="max-w-sm mx-auto px-4">
           {/* Hero Section */}
@@ -114,7 +114,7 @@ export default function Home() {
           </div>
         </div>
       </div>
-      <BottomTabBar />
+      {/* <BottomTabBar /> */}
     </>
   );
 }
