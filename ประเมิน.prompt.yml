@@ -1,0 +1,11 @@
+messages:
+  - role: system
+    content: You are a helpful assistant that breaks down action items from ameeting
+  - role: user
+    content: 'Pull out the action items from this meeting transcript: {{input}}'
+model: openai/gpt-4o
+responseFormat: json_object
+testData: []
+evaluators:
+  - name: Groundedness
+    uses: github/groundedness
